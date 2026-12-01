@@ -8,7 +8,11 @@ Nothing to install, nothing uploaded.
 
 - **Sequential Take 5**: tested on a real unit, with a live panel editor.
 - In beta, the SysEx format checked byte for byte against the maker's factory banks: Sequential
-  Prophet-6, Trigon-6, Prophet Rev2, Pro 3, Prophet-5 and Prophet-10, Oberheim OB-6 and TEO-5.
+  Prophet-6, Trigon-6, Prophet Rev2, Prophet X, Prophet 12, Pro 2, Pro 3, Prophet-5 and Prophet-10,
+  Fourm, Prophet '08, Tetra, Mopho and Mopho x4, Oberheim OB-6 and TEO-5, Waldorf Blofeld, Novation
+  Bass Station II, Behringer PRO-800.
+- In beta, checked against real dump files: Behringer DeepMind 12, Oberheim Matrix 1000, Moog
+  Minimoog Voyager.
 
 Each one has its page on [sysette.com](https://sysette.com). Write to info@sysette.com to ask for yours.
 
@@ -42,5 +46,5 @@ command when it detects the problem.
 Sysette is proprietary, closed-source software: this repository holds its description, not its code.
 The librarian is free to use; the full version is a one-time purchase.
 
-Sysette is independent and not affiliated with Sequential or Oberheim. Synth names are trademarks of their owners.
+Sysette is independent and not affiliated with Sequential, Oberheim, Moog, Behringer, Novation or Waldorf. Synth names are trademarks of their owners.
 Published by Growing Peas. Questions: info@sysette.com.
